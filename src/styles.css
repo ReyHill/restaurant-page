@@ -1,0 +1,65 @@
+body {
+    background-color: orange;
+}
+
+.site-header {
+    display: flex;
+    justify-content: end;
+    padding: 2rem;
+}
+
+#content {
+    display: flex;
+    flex-direction: column;
+}
+
+.hero-section {
+    display: flex;
+    flex-direction: column;
+    background-image: url(../imgs/pizza.jpg);
+    background-size: cover;
+    color: white;
+    height: 50vh;
+    padding: 2rem;
+    font-size: 1.5rem;
+}
+
+.information-section {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    padding: 2rem;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.info-card-home {
+    padding: 1rem;
+    text-align: center;
+    border: solid black;
+    border-radius: 25px;
+}
+
+.bell {
+    height: 3rem;
+    width: 3rem;
+}
+
+.icon {
+    height: 2rem;
+    width: 2rem;
+}
+
+.menu {
+    display: grid; 
+    grid-template-columns: repeat(2, 1fr);
+    padding: 2rem;
+    gap: 1rem; 
+    margin-top: 1rem; 
+}
+
+.menu-item {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+}
